@@ -2,8 +2,8 @@ import streamlit as st
 import requests
 import pandas as pd
 
-# CONFIGURATIE
-API_KEY = st.secrets["api_key"]
+# CONFIGURATIE (Haalt nu de key veilig uit de Secrets)
+API_KEY = st.secrets["api_key"] 
 HEADERS = {
     "x-rapidapi-key": API_KEY,
     "x-rapidapi-host": "v3.football.api-sports.io"
