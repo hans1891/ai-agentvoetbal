@@ -3,7 +3,7 @@ import requests
 import pandas as pd
 
 # CONFIGURATIE
-API_KEY = "792aecbd4emshd62e68184662279p161ac9jsn5c1282e05dbb"
+API_KEY = st.secrets["api_key"]
 HEADERS = {
     "x-rapidapi-key": API_KEY,
     "x-rapidapi-host": "v3.football.api-sports.io"
